@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرئيسية | عيادة الدكتور حسام يحيى الكعبي</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&amp;display=swap">
+    <style>
+/* الألوان: نغيرها من هنا فتتغير بكل الموقع */
+:root {
+    --main: #0b5563;
+    --light: #e3f4f4;
+    --accent: #ffd166;
+    --text: #16282d;
+}
+
+/* box-sizing: العرض يشمل الحشوة والحدود */
+* { box-sizing: border-box; }
+
+body { margin: 0; font-family: "Tajawal", sans-serif; line-height: 1.7; color: var(--text); background: #fff; }
+
+/* flexbox: الشعار بجهة والقائمة بالجهة الثانية */
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: 12px 5%; background: var(--main); color: #fff; }
+.logo { margin: 0; font-weight: 800; font-size: 1.2rem; }
+nav { display: flex; gap: 8px; }
+nav a { color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 20px; }
+nav a.active, nav a:hover { background: #fff; color: var(--main); }
+
+main { max-width: 1100px; margin: auto; padding: 0 20px; }
+section { padding: 30px 0; }
+h1, h2, h3 { color: var(--main); line-height: 1.3; }
+h1 { font-size: 2.4rem; margin-top: 0; }
+
+/* صور مرنة: ما تطلع خارج الشاشة */
+img { max-width: 100%; height: auto; }
+.wide { display: block; width: 100%; border-radius: 16px; }
+
+/* grid: عمودين بالواجهة */
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; }
+/* الإطار المقوس حول صورة السن */
+.hero img { width: 100%; background: var(--light); border-radius: 200px 200px 16px 16px; }
+
+.button { display: inline-block; background: var(--accent); color: var(--text); border: 0; border-radius: 24px; padding: 10px 28px; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+
+.services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.services article { background: var(--light); padding: 18px; border-radius: 12px; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #b7d5d8; padding: 10px; text-align: right; }
+th { background: var(--light); }
+
+form { display: flex; flex-direction: column; gap: 8px; max-width: 520px; }
+input, textarea { font: inherit; padding: 10px; border: 1px solid #5f7f85; border-radius: 8px; }
+
+#result { font-weight: 700; }
+#result.error { color: #a4161a; }
+#result.success { color: #1b6b35; }
+
+footer { background: var(--main); color: #fff; text-align: center; padding: 14px; }
+
+/* media query: للموبايل كلشي يصير بعمود واحد */
+@media (max-width: 700px) {
+    header { justify-content: center; text-align: center; }
+    .hero, .services { grid-template-columns: 1fr; }
+    h1 { font-size: 1.8rem; }
+}
+
+main[hidden]{display:none!important}
+</style>
+</head>
+<body>
+    <header>
+        <p class="logo">عيادة الدكتور حسام يحيى الكعبي لطب الأسنان</p>
+        <nav>
+        <a href="#index" class="active" aria-current="page">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#contact">اتصل بنا</a>
+        </nav>
+    </header>
+    <main id="index">
+        <section class="hero">
+            <div>
+                <h1>ابتسامة صحية تبدأ من هنا</h1>
+                <p>نعتني بأسنانك وأسنان عائلتك. احجز موعدك أو اسألنا عن العلاج المناسب.</p>
+                <a class="button" href="#contact">احجز موعدك</a>
+            </div>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+PHBhdGggZD0iTTIwMCAxMjBDMTUwIDgwIDkwIDEwMCA5NSAxNzVjMyA0NSAzMCA2MCAzOCAxMTAgNiAzOCAxNCA1NSAzMCA1NSAyMiAwIDEyLTgwIDM3LTgwczE1IDgwIDM3IDgwYzE2IDAgMjQtMTcgMzAtNTUgOC01MCAzNS02NSAzOC0xMTAgNS03NS01NS05NS0xMDUtNTV6IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwYjU1NjMiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMzUgMTUwcTE1LTI1IDQ1LTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmQxNjYiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPgo=" alt="رسم لسن أبيض سليم">
+        </section>
+        <section>
+            <h2>خدماتنا</h2>
+            <div class="services">
+                <article><h3>تنظيف الأسنان</h3><p>إزالة التكلسات والتصبغات.</p></article>
+                <article><h3>حشوات الأسنان</h3><p>علاج التسوس بحشوات بلون السن.</p></article>
+                <article><h3>تقويم الأسنان</h3><p>ترتيب الأسنان وتصحيح الإطباق.</p></article>
+            </div>
+        </section>
+    </main>
+<main id="about" hidden>
+        <section>
+            <h1>من نحن</h1>
+            <p>عيادة الدكتور حسام يحيى الكعبي عيادة أسنان في شارع 30 بمدينة الحلة. رسالتنا تقديم علاج مريح وواضح لكل مريض.</p>
+            <img class="wide" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgMzIwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjMyMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSIzMjAiIGZpbGw9IiNlM2Y0ZjQiLz48cGF0aCBkPSJNMjMwIDExMGw1NSAxMTBoMTkwbDkwIDI1IiBmaWxsPSJub25lIiBzdHJva2U9IiMwYjU1NjMiIHN0cm9rZS13aWR0aD0iMzgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zODAgMjM1djQ1TTMyMCAyODVoMTIwTTU2MCAyODBWNzBINDcwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwYjU1NjMiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjQ1NSIgY3k9IjgwIiByPSIyOCIgZmlsbD0iI2ZmZDE2NiIvPjwvc3ZnPgo=" alt="رسم لكرسي علاج الأسنان داخل العيادة">
+        </section>
+        <section>
+            <h2>الطبيب وأوقات الدوام</h2>
+            <table>
+                <tr><th>الطبيب</th><th>الأيام</th><th>الوقت</th></tr>
+                <tr><td>د. حسام يحيى الكعبي</td><td>السبت إلى الخميس</td><td>4:00 - 7:30 مساءً</td></tr>
+            </table>
+        </section>
+    </main>
+<main id="contact" hidden>
+        <section>
+            <h1>اتصل بنا</h1>
+            <form id="contact-form" novalidate>
+                <label for="name">الاسم</label>
+                <input type="text" id="name" name="name">
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email" name="email">
+                <label for="subject">الموضوع</label>
+                <input type="text" id="subject" name="subject">
+                <label for="message">الرسالة</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+                <button type="submit" class="button">إرسال</button>
+                <p id="result" role="status"></p>
+            </form>
+        </section>
+        <section>
+            <h2>معلومات العيادة</h2>
+            <ul>
+                <li>العنوان: شارع 30، الحلة، بابل</li>
+                <li>الهاتف: <span dir="ltr">0772 507 1571</span></li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>العنوان: شارع 30، الحلة، بابل</p>
+        <p>الهاتف: <span dir="ltr">0772 507 1571</span></p>
+    </footer>
+<script>
+// نجيب نموذج الاتصال من الصفحة عن طريق الـ id حقه (هذا يسمى DOM)
+const form = document.getElementById("contact-form");
+// نجيب الفقرة اللي نعرض بيها رسالة النتيجة (خطأ أو نجاح)
+const result = document.getElementById("result");
+
+// نخلي الكود ينتظر حدث الإرسال (submit) من النموذج، وداخل الدالة event يمثل هذا الحدث
+form.addEventListener("submit", function (event) {
+    // نمنع المتصفح من إعادة تحميل الصفحة، لأن هذا سلوكه الافتراضي عند الإرسال
+    event.preventDefault();
+
+    // نجيب قيمة حقل الاسم، و trim تشيل الفراغات الزايدة من البداية والنهاية
+    const name = document.getElementById("name").value.trim();
+    // نجيب قيمة حقل البريد الإلكتروني ونشيل الفراغات منه
+    const email = document.getElementById("email").value.trim();
+    // نجيب قيمة حقل الموضوع ونشيل الفراغات منه
+    const subject = document.getElementById("subject").value.trim();
+    // نجيب قيمة حقل الرسالة ونشيل الفراغات منها
+    const message = document.getElementById("message").value.trim();
+
+    // نتأكد إذا أي حقل من الأربعة فارغ (|| تعني "أو")
+    if (name === "" || email === "" || subject === "" || message === "") {
+        // نكتب رسالة الخطأ داخل الفقرة
+        result.textContent = "رجاءً املأ كل الحقول.";
+        // نعطي الفقرة كلاس error حتى يطلع النص بالأحمر (من ملف CSS)
+        result.className = "error";
+        // نوقف الدالة هنا ولا نكمل باقي الكود
+        return;
+    // نهاية شرط الحقول الفارغة
+    }
+
+    // نتأكد إذا البريد ما يحتوي على @ أو ما يحتوي على نقطة (! تعني "ليس")
+    if (!email.includes("@") || !email.includes(".")) {
+        // نكتب رسالة خطأ تقول إن البريد غير صحيح
+        result.textContent = "البريد الإلكتروني غير صحيح.";
+        // نعطي الفقرة كلاس error حتى يطلع النص بالأحمر
+        result.className = "error";
+        // نوقف الدالة هنا ولا نكمل
+        return;
+    // نهاية شرط البريد الخطأ
+    }
+
+    // إذا وصلنا هنا يعني كل البيانات صحيحة، فنكتب رسالة النجاح
+    // (ملاحظة: الموقع ما عنده سيرفر، فالرسالة ما تنرسل فعلياً، هذا تحقق فقط)
+    result.textContent = "تم التحقق من البيانات بنجاح.";
+    // نعطي الفقرة كلاس success حتى يطلع النص بالأخضر
+    result.className = "success";
+    // نفرّغ كل حقول النموذج بعد النجاح
+    form.reset();
+// نهاية الدالة ونهاية addEventListener
+});
+
+function showPage(){const id=location.hash.slice(1); const page=['index','about','contact'].includes(id)?id:'index'; document.querySelectorAll('main').forEach(m=>m.hidden=m.id!==page); document.querySelectorAll('nav a').forEach(a=>{const active=a.hash==='#'+page;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}); window.scrollTo(0,0);}
+window.addEventListener('hashchange',showPage);showPage();
+</script>
+</body>
+</html>
